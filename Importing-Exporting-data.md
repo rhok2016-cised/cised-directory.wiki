@@ -1,0 +1,1 @@
+The social enterprise data can be exported using Tools->Export feature of Wordpress. The format of the export file is wordpress XML. A future project would be needed to massage the format in case one would like to, for example, put the data in a spreadsheet for some custom analysis.
